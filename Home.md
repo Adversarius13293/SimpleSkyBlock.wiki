@@ -3,8 +3,8 @@ Welcome to the SimpleSkyBlock Wiki!
 This mod provides you with a new Skyblock world type and just a few simple ways to obtain nearly everything you would also obtain in a regular vanilla world.
 
 ### Contents:
-* [General Information](../General-Information)
-* [Creating A New World](../Creating-A-New-World)
+* [General Information](General-Information)
+* [Creating A New World](/Creating-A-New-World)
 * [World Generation](../World-Generation)
 * [Crafting Recipes](../Crafting-Recipes)
 * [Trading](../Trading)
