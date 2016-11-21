@@ -4,7 +4,7 @@ One exception are strongholds. They will be generated like in a vanilla world, t
 And of course a small starting island with a tree will be generated once at the world spawn.
 
 ## Nether
-The Nether will have removed all netherrack and glowstone blocks. There is no bedrock floor, and the random 1-block lava traps are removed. This will make the Nether to a new and dangerous Skyblock like dimension. Getting soulsand is a bit harder, but you will find way more gravel than normal. Also the quartz ore generation is a bit reduced and modified, because everything is exposed. Lava oceans are just generated like normal, and will be floating most of the time. Nether fortresses are also generated like normal, with all their blocks.
+The Nether will have removed all netherrack, glowstone and magma blocks. There is no bedrock floor, and the random 1-block lava traps are removed. This will make the Nether to a new and dangerous Skyblock like dimension. Getting soulsand is a bit harder, but you will find way more gravel than normal. Also the quartz ore generation is a bit reduced and modified, because everything is exposed. Lava oceans are just generated like normal, and will be floating most of the time. Nether fortresses are also generated like normal, with all their blocks.
 
 ## End
 The End stays completly unchanged. I think it already is Skyblock like enough.
