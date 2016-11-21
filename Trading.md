@@ -1,8 +1,8 @@
 The green robe villager is added as a forester, with following trades:
 
 ### Tier 1
-* 4-6 sugar and 1 emerald for 1 sugar cane
-* 8-12 emeralds for 1 cactus
+* 5-8 sugar and 1 emerald for 1 sugar cane
+* 1 pufferfish and 4-6 emeralds for 1 cactus
 * 4 brown wool and 1-3 emeralds for 1 cocoa beans
 
 ### Tier 2
