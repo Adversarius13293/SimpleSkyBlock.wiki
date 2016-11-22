@@ -17,6 +17,3 @@ The green robe villager is added as a forester, with following trades:
 * 1 allium and 6-9 emeralds for 1 lilac
 * 1 poppy and 6-9 emeralds for 1 rose bush
 * 1 pink tulip and 6-9 emeralds for 1 peony
-
-### Tier 4
-* 3 dirt and 3 seeds for 2 grass
