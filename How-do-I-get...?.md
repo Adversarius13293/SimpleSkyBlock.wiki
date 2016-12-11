@@ -1,4 +1,6 @@
 ## More relating to this mod:
+... **_grass blocks?_** - Only from your starting island and then let it spread to more dirt.
+
 ... **_to the Nether?_** - One stronghold portal room contains enough lava for creating a Nether portal.  
 
 ... **_coal and coal blocks?_** - Charcoal and stone can be craftet into coal ore, which drops normal coal on breaking.  
