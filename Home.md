@@ -11,4 +11,4 @@ This mod provides you with a new Skyblock world type and just a few simple ways 
 * [Trading](Trading)
 * [Other Mechanics](Other-Mechanics)
 * [How do I get...?](How-do-I-get...%3F)
-
+* [Changelog](Changelog)
