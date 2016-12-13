@@ -1,4 +1,4 @@
-A default config will be created on the first launch. It can be edited directly in the file, or ingame in the Mods options. I will just post the default configuration in here, the comments should be self explaining:
+A default config will be created on the first launch. It can be edited directly in the file, or ingame in the Mods options. If some options can't be changed while in a world, you have to switch to the main menu first. I will just post the default configuration in here, the comments should be self explaining:
 
 Disable the possibility to change mob spawner in the Nether. Since you can only have blaze spawners there in vanilla.  
 **B:"Disable Nether Spawner Change"=true**
