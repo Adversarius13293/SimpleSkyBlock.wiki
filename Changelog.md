@@ -9,6 +9,7 @@
 * Use small island when playing on hard, like the automatic deactivation of the bonus chest
 * Don't generate quartz ore inside of nether fortresses
 * Enable crafting recipes and other mechanics only for SSB world type by default
+* Make forester villager available as zombie villager
 
 ## v1.0.2 (current)
 * Added configuration file with options for:
