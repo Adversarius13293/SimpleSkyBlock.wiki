@@ -1,4 +1,4 @@
-The green robe villager is added as a forester, with following trades:
+The green robe villager is added as a forester (obtainable through villager breeding), with following trades:
 
 ### Tier 1
 * 5-8 sugar and 1 emerald for 1 sugar cane
